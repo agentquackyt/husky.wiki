@@ -1,4 +1,3 @@
-# Getting Started with Husky Routing
 Welcome to the Husky Routing wiki! This guide will help you get started with using Husky Routing in your project.
 
 ## Prerequisites
